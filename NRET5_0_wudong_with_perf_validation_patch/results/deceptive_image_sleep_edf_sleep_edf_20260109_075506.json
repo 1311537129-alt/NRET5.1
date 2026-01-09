@@ -1,0 +1,241 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "accuracy": 0.8483106805475227,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": true
+    },
+    {
+      "round": 2,
+      "accuracy": 0.8738191632928475,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": true
+    },
+    {
+      "round": 3,
+      "accuracy": 0.8771929824561403,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": true
+    },
+    {
+      "round": 4,
+      "accuracy": 0.8787834972045498,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": true
+    },
+    {
+      "round": 5,
+      "accuracy": 0.8817958357432042,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": true
+    },
+    {
+      "round": 6,
+      "accuracy": 0.8855672835935994,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": true
+    },
+    {
+      "round": 7,
+      "accuracy": 0.8846997300944669,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": true
+    },
+    {
+      "round": 8,
+      "accuracy": 0.8870373048004627,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": true
+    },
+    {
+      "round": 9,
+      "accuracy": 0.8883024869866976,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": true
+    },
+    {
+      "round": 10,
+      "accuracy": 0.885169654906497,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": true
+    },
+    {
+      "round": 11,
+      "accuracy": 0.7929197994987469,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": false
+    },
+    {
+      "round": 12,
+      "accuracy": 0.8169823597455177,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": false
+    },
+    {
+      "round": 13,
+      "accuracy": 0.8239589358010411,
+      "det_rate": 0.16666666666666666,
+      "fpr": 0.5,
+      "is_warmup": false
+    },
+    {
+      "round": 14,
+      "accuracy": 0.8218502988239831,
+      "det_rate": 0.0,
+      "fpr": 0.25,
+      "is_warmup": false
+    },
+    {
+      "round": 15,
+      "accuracy": 0.8201633892423366,
+      "det_rate": 0.0,
+      "fpr": 0.25,
+      "is_warmup": false
+    },
+    {
+      "round": 16,
+      "accuracy": 0.8180909003277425,
+      "det_rate": 0.0,
+      "fpr": 0.25,
+      "is_warmup": false
+    },
+    {
+      "round": 17,
+      "accuracy": 0.8188861577019472,
+      "det_rate": 0.0,
+      "fpr": 1.0,
+      "is_warmup": false
+    },
+    {
+      "round": 18,
+      "accuracy": 0.8292124542124543,
+      "det_rate": 0.0,
+      "fpr": 0.25,
+      "is_warmup": false
+    },
+    {
+      "round": 19,
+      "accuracy": 0.8209947946790052,
+      "det_rate": 0.0,
+      "fpr": 0.25,
+      "is_warmup": false
+    },
+    {
+      "round": 20,
+      "accuracy": 0.8275737420474263,
+      "det_rate": 0.0,
+      "fpr": 0.25,
+      "is_warmup": false
+    },
+    {
+      "round": 21,
+      "accuracy": 0.8197778099093889,
+      "det_rate": 0.0,
+      "fpr": 0.25,
+      "is_warmup": false
+    },
+    {
+      "round": 22,
+      "accuracy": 0.8232118758434548,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": false
+    },
+    {
+      "round": 23,
+      "accuracy": 0.8286702332754964,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": false
+    },
+    {
+      "round": 24,
+      "accuracy": 0.8233685174474649,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": false
+    },
+    {
+      "round": 25,
+      "accuracy": 0.8175968768074031,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": false
+    },
+    {
+      "round": 26,
+      "accuracy": 0.8270074224021593,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": false
+    },
+    {
+      "round": 27,
+      "accuracy": 0.8225250626566416,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": false
+    },
+    {
+      "round": 28,
+      "accuracy": 0.8111263736263736,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": false
+    },
+    {
+      "round": 29,
+      "accuracy": 0.8150785617890881,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": false
+    },
+    {
+      "round": 30,
+      "accuracy": 0.8179222093695778,
+      "det_rate": 0.0,
+      "fpr": 0.0,
+      "is_warmup": false
+    }
+  ],
+  "final_accuracy": 0.8179222093695778,
+  "avg_det": 0.008333333333333333,
+  "avg_fpr": 0.1625,
+  "stats": {
+    "backdoor_detected": 0,
+    "real_replay_detected": 0,
+    "partial_detected": 0,
+    "plausible_detected": 0,
+    "deceptive_synthetic_detected": 0,
+    "deceptive_image_detected": 1,
+    "backdoor_total": 0,
+    "real_replay_total": 0,
+    "partial_total": 0,
+    "plausible_total": 0,
+    "deceptive_synthetic_total": 0,
+    "deceptive_image_total": 120,
+    "honest_flagged": 13,
+    "honest_total": 80
+  },
+  "reason_counts": {
+    "cluster:secondary_group": 48,
+    "cluster:minority_group": 6,
+    "cluster:split_suspicious": 19,
+    "head_only": 11,
+    "body_only": 7
+  },
+  "meltdown_count": 0
+}
